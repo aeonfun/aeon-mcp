@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="assets/readme-hero.jpg" alt="Aeon MCP - Connect your coding agent to Aeon. Hosted MCP server, nothing to run locally, no API key." width="100%" />
+  <img src="assets/readme-hero.jpg" alt="Diel Cloud MCP - Connect your coding agent to Diel Cloud. Hosted MCP server, nothing to run locally, no API key." width="100%" />
 </p>
 
 <p align="center">
   <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;&nbsp;
-  <a href="https://github.com/aeonfun/aeon-mcp/stargazers"><img src="assets/btn-star.svg" alt="Star Aeon MCP on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="#install"><img src="assets/btn-install.svg" alt="Install Aeon MCP" height="34" align="absmiddle"></a>&nbsp;&nbsp;
+  <a href="https://github.com/aeonfun/aeon-mcp/stargazers"><img src="assets/btn-star.svg" alt="Star Diel Cloud MCP on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
+  <a href="#install"><img src="assets/btn-install.svg" alt="Install Diel Cloud MCP" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://x.com/aeonframework"><img src="assets/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://bankr.bot/discover/0xbf8e8f0e8866a7052f948c16508644347c57aba3"><img src="assets/btn-bankr.svg" alt="$AEON on Bankr" height="34" align="absmiddle"></a>
 </p>
 
 > Multiply yourself ⭐ Give every idea its own swarm, 24/7. Outwork any company.
 
-Connect your coding agent to [Aeon](https://www.aeon.fun/connect). This repo is a small plugin and extension that points Claude Code, Codex, Gemini CLI, Cursor, VS Code, GitHub Copilot CLI, Kimi Code, Kiro, Grok and other clients at Aeon's hosted MCP server. There is nothing to run locally and no API key.
+Connect your coding agent to [Diel Cloud](https://www.aeon.fun/connect). This repo is a small plugin and extension that points Claude Code, Codex, Gemini CLI, Cursor, VS Code, GitHub Copilot CLI, Kimi Code, Kiro, Grok and other clients at the Diel Cloud hosted MCP server. There is nothing to run locally and no API key.
 
 **Server URL:** `https://www.aeon.fun/connect/mcp` (remote, Streamable HTTP, OAuth 2.1 with PKCE)
 
@@ -20,7 +20,7 @@ With it you can list and run skills, follow runs and read their output, search t
 
 ## Sign in
 
-The first time your client connects, it opens a browser window. Sign in with GitHub and pick which Aeon agent (repo) the client may use. That is all the setup there is. Don't have an agent yet? Start at [www.aeon.fun/connect](https://www.aeon.fun/connect).
+The first time your client connects, it opens a browser window. Sign in with GitHub and pick which Diel Cloud agent (repo) the client may use. That is all the setup there is. Don't have an agent yet? Start at [www.aeon.fun/connect](https://www.aeon.fun/connect).
 
 ## Install
 
@@ -119,7 +119,7 @@ In Kimi Code, run `/plugins install https://github.com/aeonfun/aeon-mcp`, then `
 openclaw plugins install clawhub:aeon
 ```
 
-Then enable the plugin and connect your Aeon agent when OpenClaw asks.
+Then enable the plugin and connect your Diel Cloud agent when OpenClaw asks.
 
 ### Grok
 
@@ -127,7 +127,7 @@ In Grok, open **Connectors > New > Custom** and paste `https://www.aeon.fun/conn
 
 ### Chat apps
 
-These apps let you add Aeon yourself as a custom connector with the server URL. Each opens a GitHub sign-in on first use.
+These apps let you add Diel Cloud yourself as a custom connector with the server URL. Each opens a GitHub sign-in on first use.
 
 - **Le Chat (Mistral):** Connectors > Add Connector > Custom MCP Connector
 - **Perplexity and Comet:** Settings > Connectors > Custom connector > Remote
@@ -170,7 +170,7 @@ Every file only points at `https://www.aeon.fun/connect/mcp`. No code runs on yo
 
 - Docs: [www.aeon.fun/docs#mcp-hosted](https://www.aeon.fun/docs#mcp-hosted)
 - Official MCP Registry: `fun.aeon/aeon`
-- Aeon framework (MIT): [github.com/aeonfun/aeon](https://github.com/aeonfun/aeon)
+- Diel Cloud framework (MIT): [github.com/aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud)
 - Privacy: [www.aeon.fun/privacy](https://www.aeon.fun/privacy)
 - Terms: [www.aeon.fun/terms](https://www.aeon.fun/terms)
 - Support: [aaron@aeon.fun](mailto:aaron@aeon.fun)

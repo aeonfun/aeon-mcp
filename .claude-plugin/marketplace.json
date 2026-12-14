@@ -5,13 +5,13 @@
     "email": "aaron@aeon.fun"
   },
   "metadata": {
-    "description": "Aeon plugins for coding agents"
+    "description": "Diel Cloud plugins for coding agents"
   },
   "plugins": [
     {
       "name": "aeon",
       "source": "./",
-      "description": "Connect your coding agent to Aeon's hosted MCP server to run and manage your Aeon autonomous agent from chat: skills, runs, memory, strategy, packs and settings. Sign in with GitHub, no API key.",
+      "description": "Connect your coding agent to the Diel Cloud hosted MCP server to run and manage your Diel Cloud agent from chat: skills, runs, memory, strategy, packs and settings. Sign in with GitHub, no API key.",
       "version": "1.1.0",
       "author": {
         "name": "Aaron Elijah Mars",
