@@ -10,7 +10,7 @@
   <a href="https://bankr.bot/discover/0xbf8e8f0e8866a7052f948c16508644347c57aba3"><img src="assets/btn-bankr.svg" alt="$AEON on Bankr" height="34" align="absmiddle"></a>
 </p>
 
-> Multiply yourself ⭐ Give every idea its own swarm, 24/7. Outwork any company.
+> AI agents that ship PRs, find bugs and write your reports, 24/7.
 
 Connect your coding agent to [Diel Cloud](https://www.aeon.fun/connect). This repo is a small plugin and extension that points Claude Code, Codex, Gemini CLI, Cursor, VS Code, GitHub Copilot CLI, Kimi Code, Kiro, Grok and other clients at the Diel Cloud hosted MCP server. There is nothing to run locally and no API key.
 
@@ -168,7 +168,7 @@ Every file only points at `https://www.aeon.fun/connect/mcp`. No code runs on yo
 
 ## Links
 
-- Docs: [www.aeon.fun/docs#mcp-hosted](https://www.aeon.fun/docs#mcp-hosted)
+- Docs: [apps/mcp-server in aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud/blob/main/apps/mcp-server/README.md)
 - Official MCP Registry: `fun.aeon/aeon`
 - Diel Cloud framework (MIT): [github.com/aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud)
 - Privacy: [www.aeon.fun/privacy](https://www.aeon.fun/privacy)
