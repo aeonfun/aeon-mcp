@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;&nbsp;
-  <a href="https://github.com/aeonfun/aeon-mcp/stargazers"><img src="assets/btn-star.svg" alt="Star Diel Cloud MCP on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
+  <a href="https://github.com/aeonfun/diel-mcp/stargazers"><img src="assets/btn-star.svg" alt="Star Diel Cloud MCP on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="#install"><img src="assets/btn-install.svg" alt="Install Diel Cloud MCP" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://x.com/aeonframework"><img src="assets/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://bankr.bot/discover/0xbf8e8f0e8866a7052f948c16508644347c57aba3"><img src="assets/btn-bankr.svg" alt="$AEON on Bankr" height="34" align="absmiddle"></a>
@@ -33,7 +33,7 @@ claude mcp add --transport http aeon https://www.aeon.fun/connect/mcp
 Then run `/mcp` in Claude Code and sign in. Or install this repo as a plugin:
 
 ```bash
-claude plugin marketplace add aeonfun/aeon-mcp
+claude plugin marketplace add aeonfun/diel-mcp
 claude plugin install aeon@aeon
 ```
 
@@ -46,7 +46,7 @@ codex mcp add aeon --url https://www.aeon.fun/connect/mcp
 If the sign-in window does not open, run `codex mcp login aeon`. Or install this repo as a plugin:
 
 ```bash
-codex plugin marketplace add aeonfun/aeon-mcp
+codex plugin marketplace add aeonfun/diel-mcp
 ```
 
 ### Gemini CLI
@@ -54,7 +54,7 @@ codex plugin marketplace add aeonfun/aeon-mcp
 Install this repo as an extension:
 
 ```bash
-gemini extensions install https://github.com/aeonfun/aeon-mcp
+gemini extensions install https://github.com/aeonfun/diel-mcp
 ```
 
 Then run `/mcp auth aeon` in Gemini CLI to sign in. To add only the server instead: `gemini mcp add --transport http aeon https://www.aeon.fun/connect/mcp`.
@@ -90,12 +90,12 @@ Or add this to `.vscode/mcp.json`:
 ### GitHub Copilot CLI
 
 ```bash
-copilot plugin install aeonfun/aeon-mcp
+copilot plugin install aeonfun/diel-mcp
 ```
 
 ### Kimi Code
 
-In Kimi Code, run `/plugins install https://github.com/aeonfun/aeon-mcp`, then `/mcp-config login aeon` to sign in.
+In Kimi Code, run `/plugins install https://github.com/aeonfun/diel-mcp`, then `/mcp-config login aeon` to sign in.
 
 ### Kiro
 
@@ -161,7 +161,7 @@ These apps let you add Diel Cloud yourself as a custom connector with the server
 | `.grok-plugin/plugin.json` | Grok Build plugin |
 | `gemini-extension.json` + `GEMINI.md` | Gemini CLI extension |
 | `.kimi-plugin/plugin.json` | Kimi Code plugin |
-| `.minimax-plugin/plugin.json` + `aeon.mcp.json` | MiniMax plugin |
+| `.minimax-plugin/plugin.json` + `diel.mcp.json` | MiniMax plugin |
 | `openclaw.plugin.json` + `package.json` | OpenClaw plugin (ClawHub) |
 
 Every file only points at `https://www.aeon.fun/connect/mcp`. No code runs on your machine, and the plugin reads no local files or environment variables.

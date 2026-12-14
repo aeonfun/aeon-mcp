@@ -8,7 +8,7 @@
     "email": "aaron@aeon.fun"
   },
   "homepage": "https://www.aeon.fun/connect",
-  "repository": "https://github.com/aeonfun/aeon-mcp",
+  "repository": "https://github.com/aeonfun/diel-mcp",
   "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [

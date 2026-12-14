@@ -9,12 +9,12 @@
     "url": "https://www.aeon.fun"
   },
   "homepage": "https://www.aeon.fun/connect",
-  "repository": "https://github.com/aeonfun/aeon-mcp",
+  "repository": "https://github.com/aeonfun/diel-mcp",
   "license": "MIT",
   "keywords": [
     "aeon",
     "aeon-agent",
-    "aeon-mcp",
+    "diel-mcp",
     "mcp",
     "autonomous-agent",
     "github-actions"
