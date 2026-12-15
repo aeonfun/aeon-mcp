@@ -6,8 +6,7 @@
   <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;&nbsp;
   <a href="https://github.com/aeonfun/diel-mcp/stargazers"><img src="assets/btn-star.svg" alt="Star Diel Cloud MCP on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="#install"><img src="assets/btn-install.svg" alt="Install Diel Cloud MCP" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="https://x.com/aeonframework"><img src="assets/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="https://bankr.bot/discover/0xbf8e8f0e8866a7052f948c16508644347c57aba3"><img src="assets/btn-bankr.svg" alt="$AEON on Bankr" height="34" align="absmiddle"></a>
+  <a href="https://x.com/aeonframework"><img src="assets/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>
 </p>
 
 > AI agents that ship PRs, find bugs and write your reports, 24/7.
